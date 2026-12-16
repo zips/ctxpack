@@ -1,0 +1,9 @@
+[package]
+name = "ctxpack"
+version = "0.1.0"
+edition = "2021"
+description = "Pack a folder of code into one prompt-ready file for an LLM, skipping what .gitignore skips."
+license = "MIT"
+repository = "https://github.com/zips/ctxpack"
+
+[dependencies]
